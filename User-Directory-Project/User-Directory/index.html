@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">COMMUNITY</p>
+      <h1>User Directory</h1>
+      <p class="subtitle">Explore the people in our community.</p>
+    </header>
+
+    <label class="search-wrap" for="search">
+      <span aria-hidden="true">⌕</span>
+      <input type="search" id="search" placeholder="Search by name..." autocomplete="off">
+    </label>
+
+    <p id="status" class="status" role="status">Loading users...</p>
+    <section id="results" class="users" aria-live="polite"></section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
